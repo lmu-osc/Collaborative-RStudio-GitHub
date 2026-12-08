@@ -5,8 +5,8 @@ citation:
   title: "Collaborative coding with GitHub and RStudio"
   container-title: "LMU Open Science Center"
   url: https://lmu-osc.github.io/Collaborative-RStudio-GitHub/
-  doi: "DOI HERE"
-  version: 1.0.0
+  doi: "10.5281/zenodo.24978312"
+  version: 1.0.2
 author:
   - name: Anna Krystalli
     roles: [conceptualization, funding acquisition, methodology, software, writing - original draft, writing - editing & review]
