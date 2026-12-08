@@ -14,7 +14,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-1316-7382"
     affiliation: "University of Oxford"
 title: "Collaborative coding with GitHub and RStudio"
-version: 1.0.0
+version: 1.0.2
 doi: 10.5281/zenodo.0000000
 date-released: 2024-01-15
 repository-code: "https://github.com/lmu-osc/Collaborative-RStudio-GitHub"
@@ -32,7 +32,7 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0002-1316-7382"
   title: "Collaborative coding with GitHub and RStudio"
   year: 2024
-  doi: 10.5281/zenodo.0000000
+  doi: 10.5281/zenodo.24978312
   publisher:
     name: "LMU Open Science Center"
   repository-code: "https://github.com/lmu-osc/Collaborative-RStudio-GitHub"
