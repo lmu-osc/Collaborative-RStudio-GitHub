@@ -1,6 +1,5 @@
 ---
 title: Collaborative coding with GitHub and RStudio
-bibliography: references.bib
 ---
 
 ```{r}
