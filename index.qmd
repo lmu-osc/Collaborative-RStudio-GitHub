@@ -13,7 +13,7 @@ library(xml2)
 
 ## About this work
 
-This work was originally created by [Anna Krystalli](https://github.com/annakrystalli) from [RSE-Sheffield](https://github.com/RSE-Sheffield) under a MIT licence ([original repository](https://github.com/RSE-Sheffield/collaborative_github_exercise)). It was subsequently adapted by [Malika Ihle](https://ox.ukrn.org/people/#MalikaIhle) during her time at [Reproducible Research Oxford](https://ox.ukrn.org/), with the contributions of Adam Kenny. It is now maintained by [Malika Ihle](https://www.osc.lmu.de/people/people/malika-ihle.html) at the [LMU Open Science Center](https://www.osc.lmu.de/). The overview image is from [Dumitru Uzun](https://duzun.me/). The exercise is based on the [research](https://doi.org/10.1073/pnas.1602683113) of Jen Brightt [@bright_shapes_2016] who also kindly provided the gifs used in the exercise. You are free to use, copy, modify, distribute this work for your own projects.
+This work was originally created by [Anna Krystalli](https://github.com/annakrystalli) from [RSE-Sheffield](https://github.com/RSE-Sheffield) under a MIT licence ([original repository](https://github.com/RSE-Sheffield/collaborative_github_exercise)). It was subsequently adapted by [Malika Ihle](https://ox.ukrn.org/people/#MalikaIhle) during her time at [Reproducible Research Oxford](https://ox.ukrn.org/), with the contributions of Adam Kenny. It is now maintained by [Malika Ihle](https://www.osc.lmu.de/people/people/malika-ihle.html) at the [LMU Open Science Center](https://www.osc.lmu.de/). The overview image is from [Dumitru Uzun](https://duzun.me/). The exercise is based on the research of Jen Bright on bird beak shapes [@bright_shapes_2016] who also kindly provided the gifs used in the exercise. You are free to use, copy, modify, distribute this work for your own projects.
 
 This session follows-up from the [Introduction to RStudio, Git, and GitHub](https://lmu-osc.github.io/Introduction-RStudio-Git-GitHub/) and is accompanied by this 10 min introductory [videorecording](https://osf.io/dcqt9/).
 
@@ -59,3 +59,5 @@ The material is self-paced and it is necessary that you work through the section
 ::: {.callout-tip title="Questions about this tutorial?"}
 **If you have questions for the author of this tutorial, please take a look at the [About](about.qmd) page.**
 :::
+
+## References
